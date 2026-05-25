@@ -1,5 +1,6 @@
 
 ### Convert LineString to polygons (e.g. with roads)
+First, change the Coordinate Reference System (step 1-2)
 1. In the `Processing Toolbox`, open `Reproject layer`
 2. In “Target CRS”, select `Project CRS: EPSG:3006 - SWEREF99 TM` and click Run
 3. Select the newly created layer.
